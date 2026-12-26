@@ -105,13 +105,13 @@
     <section class="content">
       <h3 id="trade-center">Proof & Writing Samples</h3>
         <p>
-          Below are two homework assignments that I completed during my MS degree. First is an assignment on numerical methods for 
-          ODEs as part of my graduate course in numerical analysis. As part of this assignemnt, I implemented an implicit Euler time-stepping 
-          method to solve a predator-prey ODE system using R. Second is an assignemnt for a graduate topics course on artificial intelligence. 
-          As part of this assignment, I studied PCA as an optimal linear autoencoder and the optimality conditions of the Laplacian Eigenmap. 
+          Below are two homework assignments that I completed during my MS degree. First is an assignment on the Lebesgue integral and
+          convergence as part of my graduate course in analysis. Second is an assignemnt for a graduate topics course on artificial 
+          intelligence. As part of this assignment, I studied PCA as an optimal linear autoencoder and the optimality conditions of 
+          the Laplacian Eigenmap. 
           <div class="row">
             <div class="column">
-              <a href="/files/NumericalAnalysis_SampleHW.pdf"> <img class="img-clickable" src="/images/predator-prey.png" alt="ode-predator-prey" /> </a> 
+              <a href="/files/WritingSample_Analysis.pdf"> <img class="img-clickable" src="/images/analysisHW.png" alt="riemann-lebesgue" /> </a> 
             </div>
             <div class="column">
               <a href="/files/AI_SampleHW.pdf"> <img class="img-clickable" src="/images/eigenmaps.png" alt="eigen-map-proofs" /> </a> 
@@ -123,7 +123,7 @@
     <section class="title"><h2 id="languages">Programming Languages</h2>
       <hr class="page-break">
       <div id="body-list">
-        <li> <p> Python, Java, JavaScript, R, Rust, C </p> </li>
+        <li> <p> Python, Java, JavaScript, R, Rust, C/C++ </p> </li>
       </div>
     </section>
 
@@ -170,7 +170,7 @@
     <section class="title"><h2 id="dsml">Machine Learning & Data Science</h2>
       <hr class="page-break">
       <div id="body-list">
-        <li> <p> NumPy, SciPy, PyTorch, Pandas, Plotly, matplotlib, RStudio, Tidyverse, Wolfram Mathematica </p> </li>
+        <li> <p> NumPy, SciPy, PyTorch, Pandas, Plotly, matplotlib, JAX, RStudio, Tidyverse, Wolfram Mathematica </p> </li>
       </div>
     </section>
 
@@ -203,6 +203,32 @@
           <div class="row">
             <div class="column">
               <a href="/assets/pages/DigitRecognizer/DigitRecognizer.html"> <img class="img-clickable" src="/images/digit_rec_screenshot.png" alt="digit recognizer code" /> </a> 
+            </div>
+          </div>
+        </p>
+    </section>
+
+    <section class="title"><h2 id="scicomp">Numerical Analysis</h2>
+      <hr class="page-break">
+      <div id="body-list">
+        <li> <p> Mathematical foundations, Implementation, Parallel computing </p> </li>
+      </div>
+    </section>
+
+    <section class="content">
+      <h3 id="ploy-tri">Finite Elements for the Wave Equation</h3>
+        <p>
+          This project was an in depth overview of the Finite Element Method, using the scalar wave equation as a
+          running example. The paper includes mathematical formulation, global assembly, parallel implementation 
+          and convergence analysis. The code was written in Python, and utilizes <a href="https://docs.jax.dev/en/latest/">Jax</a> 
+          for element-wise vectorized assembly and <a href="https://gmsh.info/">GMSH</a> for mesh generation. This served 
+          as a culminating project to my Scientific Computing course at Tufts University. Check out the links below for more details.  
+          <div class="row">
+            <div class="column">
+              <a href="https://github.com/ChristianLentz/waveFEM"> <img class="img-clickable" src="/images/gauss_sin_forcing.gif" alt="fem simulation" /> </a> 
+            </div>
+            <div class="column">
+              <a href="/files/ChristianLentz_FinalProject_cs150.pdf"> <img class="img-clickable" src="/images/FEM_paper_screenshot.png" alt="fem paper" /> </a> 
             </div>
           </div>
         </p>
